@@ -1,0 +1,10 @@
+opencv-python>=4.8,<5
+mediapipe>=0.10.9
+Pillow>=10.0
+numpy>=1.24
+
+# NOTE: opencv-python is pinned to <5 because OpenCV 5.0 (June 2026) moved
+# the legacy Haar Cascade objdetect classes (cv2.CascadeClassifier) out of
+# the core package into opencv_contrib's xobjdetect module. Our OpenCV
+# fallback detector in detector.py relies on cv2.CascadeClassifier being
+# available directly, so stay on the 4.x line unless that code is updated.
